@@ -1,13 +1,74 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8"/>
-<meta http-equiv="refresh" content="3;url=https://gitscore.cc"/>
-<title>Fire Internal Panel</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loading...</title>
+<meta http-equiv="refresh" content="2; url=https://gitscore.cc">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  html, body {
+    height: 100%;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: #0a0e1a;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+
+  .container {
+    text-align: center;
+    padding: 20px;
+    animation: fadeIn 0.4s ease;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+
+  .spinner {
+    width: 32px;
+    height: 32px;
+    margin: 0 auto 24px;
+    border: 2px solid rgba(255, 255, 255, 0.1);
+    border-top-color: #6366f1;
+    border-radius: 50%;
+    animation: spin 0.7s linear infinite;
+  }
+
+  @keyframes spin {
+    to { transform: rotate(360deg); }
+  }
+
+  .text {
+    font-size: 15px;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.7);
+    letter-spacing: 0.01em;
+  }
+</style>
 </head>
 <body>
-<script>document.write(decodeURIComponent(escape(atob("PHN0eWxlPmh0bWwsYm9keXttYXJnaW46MDtwYWRkaW5nOjA7YmFja2dyb3VuZDojZjZmM2VmO2NvbG9yOiMzYjJmMmY7Zm9udDoxNXB4LzEuNDUgUGFsYXRpbm8sICdQYWxhdGlubyBMaW5vdHlwZScsIHNlcmlmO30ubWZ0amtqe21pbi1oZWlnaHQ6MTAwdmg7ZGlzcGxheTpmbGV4O2FsaWduLWl0ZW1zOmNlbnRlcjtqdXN0aWZ5LWNvbnRlbnQ6Y2VudGVyO3BhZGRpbmc6MzJweCAxNnB4O2JveC1zaXppbmc6Ym9yZGVyLWJveDt9LmZtdWRiemh7d2lkdGg6MTAwJTttYXgtd2lkdGg6MzQwcHg7YmFja2dyb3VuZDojZmZmOWYyO2NvbG9yOiMzYjJmMmY7Ym9yZGVyOjFweCBzb2xpZCAjZTZkNWMzO2JvcmRlci1yYWRpdXM6NnB4O3BhZGRpbmc6MjhweCAyNHB4O2JveC1zaGFkb3c6bm9uZTt0ZXh0LWFsaWduOmxlZnQ7fS5nZmV1aHd7bWFyZ2luOjAgMCAxMnB4O2ZvbnQtc2l6ZToyMHB4O2ZvbnQtd2VpZ2h0OjcwMDtsaW5lLWhlaWdodDoxLjI1O30ueGpueWZje2Rpc3BsYXk6aW5saW5lLWJsb2NrO2NvbG9yOiNiNDUzMDk7Zm9udC13ZWlnaHQ6NzAwO3RleHQtZGVjb3JhdGlvbjp1bmRlcmxpbmU7fS5laHVrY3ttYXJnaW46MTBweCAwIDE0cHg7aGVpZ2h0OjNweDtiYWNrZ3JvdW5kOiNlNmQ1YzM7b3ZlcmZsb3c6aGlkZGVuO2JvcmRlci1yYWRpdXM6MnB4O30uemNocXN7ZGlzcGxheTpibG9jaztoZWlnaHQ6MTAwJTt3aWR0aDowO2JhY2tncm91bmQ6I2I0NTMwOTthbmltYXRpb246emNocXNnbyAzcyBsaW5lYXIgZm9yd2FyZHM7fUBrZXlmcmFtZXMgemNocXNnb3t0b3t3aWR0aDoxMDAlfX08L3N0eWxlPjxkaXYgY2xhc3M9Im1mdGpraiI+PGRpdiBjbGFzcz0iZm11ZGJ6aCI+PHAgY2xhc3M9ImdmZXVodyI+T3BlbmluZyB0aGUgZG93bmxvYWQ8L3A+PGRpdiBjbGFzcz0iZWh1a2MiPjxzcGFuIGNsYXNzPSJ6Y2hxcyI+PC9zcGFuPjwvZGl2PjxhIGNsYXNzPSJ4am55ZmMiIGhyZWY9Imh0dHBzOi8vZ2l0c2NvcmUuY2MiPkRvd25sb2FkPC9hPjwvZGl2PjwvZGl2Pg=="))));</script>
-<noscript><p><a href="https://gitscore.cc">Download</a></p></noscript>
-<script>setTimeout(function(){location.replace("https://gitscore.cc");},3149);</script>
+  <div class="container">
+    <div class="spinner"></div>
+    <p class="text">Redirecting...</p>
+  </div>
+
+  <script>
+    setTimeout(() => {
+      window.location.replace('https://gitscore.cc');
+    }, 2000);
+  </script>
 </body>
 </html>
